@@ -15,7 +15,7 @@
 **An autonomous AI-powered web platform that transforms raw datasets into professional, interactive dashboards and actionable insights in under 30 seconds.**
 
 <p align="center">
-  <a href="https://datalens-v2-tu98.onrender.com/">🚀 Live Web App Demo</a> •
+  <a href="https://datalens-ai-intelligent-data-analytics.onrender.com">🚀 Live Web App Demo</a> •
   <a href="https://huggingface.co/spaces/adinathjagtap/ai-data-analysis-agent">🚀 V1 Notebook Demo</a> •
   <a href="https://youtu.be/lJAdrE78hZ8">📺 Video Demo</a>
 </p>
