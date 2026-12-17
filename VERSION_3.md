@@ -4,7 +4,7 @@ Your personal AI data analyst for cleaning messy spreadsheets, building decision
 
 - Live web application: [datalens-ai.syntaxsyndicate.co.in](https://datalens-ai.syntaxsyndicate.co.in)
 - Repository index: [README.md](./README.md)
-- Open-source archives: [V2 Flask Web App](./v2/README.md) | [V1 Notebook](./v1/README.md)
+- Open-source archives: [V2 Local Flask App](./v2/VERSION_2.md) | [V1 Notebook](./v1/VERSION_1.md)
 
 > Source notice: DataLens AI V3 is private, closed-source software. This page documents V3 user-facing capabilities, workflows, and deliverables without disclosing internal code, application mechanics, or system architecture.
 
@@ -83,7 +83,7 @@ When you want teammates, clients, or leadership to review findings, you can gene
 
 | Capability | V1 (Notebook) | V2 (Flask Archive) | V3 (Live Production) |
 | :--- | :--- | :--- | :--- |
-| Access model | Jupyter / Colab notebook | Self-hosted web app | Hosted cloud web platform |
+| Access model | Jupyter / Colab notebook | Local Flask app (deployment removed) | Hosted web platform |
 | Target user | Technical users comfortable running Python cells | Developers self-hosting a local/Render server | Analysts, founders, ops, and business teams |
 | Cleaning workflow | Scripted notebook cells with percentile capping | Automatic pass-through cleaning on upload | Automated cleanup plus interactive Data Report row review |
 | Outlier and anomaly control | Automatic numeric capping | Static warning notes | Interactive inspect, edit inline, keep real data, or drop controls |
@@ -91,7 +91,7 @@ When you want teammates, clients, or leadership to review findings, you can gene
 | Currency options | None | Fixed formatting | Live USD and INR display toggle |
 | Export options | Inline notebook outputs | CSV, Excel, JSON, Parquet, PDF | Cleaned CSV, formatted `.xlsx`, PDF reports, Power BI, Tableau |
 | External sharing | Export files manually | Password-protected Flask share URL | Browser-ready public dashboard links across devices |
-| Source availability | Open source ([v1/](./v1/README.md)) | Open source ([v2/](./v2/README.md)) | Private |
+| Source availability | Open source ([v1/](./v1/VERSION_1.md)) | Open source ([v2/](./v2/VERSION_2.md)) | Private |
 
 ---
 
